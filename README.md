@@ -1,16 +1,24 @@
 # Prescripto – Doctor Appointment Booking System
 
-A full-stack Doctor Appointment Booking System built using the MERN Stack (MongoDB, Express.js, React.js, and Node.js). This project allows patients to find doctors, book appointments, manage profiles, and make payments through an easy-to-use interface.
+A full-stack Doctor Appointment Booking System built using the MERN Stack (MongoDB, Express.js, React.js, and Node.js). Prescripto allows patients to find doctors, book appointments, manage profiles, and make payments through an easy-to-use interface.
 
 ## 🚀 Live Demo
 
-Coming Soon...
+- Patient Frontend: https://prescripto-frontend-five-lac.vercel.app/
+- Admin Panel: https://prescripto-admin-drab.vercel.app/
+- Backend API: https://prescripto-backend-zeta-azure.vercel.app/
 
 ## 📌 Project Overview
 
 Prescripto is a full-stack healthcare appointment booking application designed to simplify the process of finding doctors and scheduling medical appointments.
 
-The application provides three separate panels: Patient Panel, Doctor Panel, and Admin Panel. Each panel offers specific functionality to manage appointments and doctor-related activities.
+The application provides three separate panels:
+
+- Patient Panel
+- Doctor Panel
+- Admin Panel
+
+Each panel offers specific functionality to manage appointments, doctor profiles, and availability.
 
 The main focus of this project was to practice full-stack development, REST API integration, authentication, database management, and responsive UI development.
 
@@ -43,7 +51,7 @@ The main focus of this project was to practice full-stack development, REST API 
 
 ## 🛠️ Technologies Used
 
-Frontend:
+### Frontend
 - React.js
 - JavaScript
 - HTML5
@@ -52,7 +60,7 @@ Frontend:
 - Axios
 - React Router DOM
 
-Backend:
+### Backend
 - Node.js
 - Express.js
 - MongoDB
@@ -61,17 +69,19 @@ Backend:
 - Bcrypt
 - Cloudinary
 
-Tools & Services:
+### Tools & Services
 - Git & GitHub
 - Postman
 - MongoDB Atlas
 - Cloudinary
 - Razorpay
+- Vercel
 
 ## 📂 Project Structure
 
 text
 Prescripto/
+│
 ├── admin/
 │   ├── src/
 │   ├── public/
@@ -92,6 +102,8 @@ Prescripto/
 │   └── package.json
 │
 ├── .gitignore
+├── package.json
+├── package-lock.json
 └── README.md
 
 
@@ -119,6 +131,7 @@ npm install
 Create a .env file inside the backend folder and add your own configuration:
 
 env
+PORT=4000
 MONGODB_URI=your_mongodb_connection_string
 CLOUDINARY_NAME=your_cloudinary_name
 CLOUDINARY_API_KEY=your_cloudinary_api_key
@@ -137,7 +150,7 @@ cd Frontend
 npm install
 
 
-Create a .env file:
+Create a .env file inside the Frontend folder:
 
 env
 VITE_BACKEND_URL=http://localhost:4000
@@ -158,7 +171,7 @@ cd admin
 npm install
 
 
-Create a .env file:
+Create a .env file inside the admin folder:
 
 env
 VITE_BACKEND_URL=http://localhost:4000
@@ -184,6 +197,7 @@ Through this project, I improved my practical knowledge of:
 - Appointment booking and management
 - Payment gateway integration
 - Frontend and backend connectivity
+- Deploying applications using Vercel
 
 ## 👨‍💻 Author
 
@@ -191,7 +205,8 @@ Anas Jameel
 
 Frontend Developer | MERN Stack Developer
 
-GitHub: [Jameelanas7860](https://github.com/Jameelanas7860)
+- GitHub: https://github.com/Jameelanas7860
+- LinkedIn: https://linkedin.com/in/anasjameelfd/
 
 ## 📄 License
 
